@@ -76,11 +76,26 @@
               <div class="row g-3 align-items-end mt-1 mb-4">
                 <div class="col-12 col-md-7">
                   <label class="form-label d-block mb-2">We Accept Credit Cards</label>
-                  <div class="d-flex flex-wrap gap-2">
-                    <span class="border rounded px-3 py-2 bg-white" aria-label="Visa"><i class="fa-brands fa-cc-visa fa-2x"></i></span>
-                    <span class="border rounded px-3 py-2 bg-white" aria-label="Mastercard"><i class="fa-brands fa-cc-mastercard fa-2x"></i></span>
-                    <span class="border rounded px-3 py-2 bg-white" aria-label="American Express"><i class="fa-brands fa-cc-amex fa-2x"></i></span>
-                    <span class="border rounded px-3 py-2 bg-white" aria-label="PayPal"><i class="fa-brands fa-cc-paypal fa-2x"></i></span>
+                  <div class="d-flex flex-wrap gap-3">
+                    <label class="form-check border rounded px-3 py-2 bg-white m-0 d-flex align-items-center gap-2" aria-label="Visa">
+                      <input class="form-check-input m-0" type="radio" name="paymentMethod" value="visa" checked>
+                      <i class="fa-brands fa-cc-visa fa-2x"></i>
+                    </label>
+
+                    <label class="form-check border rounded px-3 py-2 bg-white m-0 d-flex align-items-center gap-2" aria-label="Mastercard">
+                      <input class="form-check-input m-0" type="radio" name="paymentMethod" value="mastercard">
+                      <i class="fa-brands fa-cc-mastercard fa-2x"></i>
+                    </label>
+
+                    <label class="form-check border rounded px-3 py-2 bg-white m-0 d-flex align-items-center gap-2" aria-label="American Express">
+                      <input class="form-check-input m-0" type="radio" name="paymentMethod" value="amex">
+                      <i class="fa-brands fa-cc-amex fa-2x"></i>
+                    </label>
+
+                    <label class="form-check border rounded px-3 py-2 bg-white m-0 d-flex align-items-center gap-2" aria-label="PayPal">
+                      <input class="form-check-input m-0" type="radio" name="paymentMethod" value="paypal">
+                      <i class="fa-brands fa-cc-paypal fa-2x"></i>
+                    </label>
                   </div>
                 </div>
 
